@@ -47,12 +47,12 @@
   },
   "devDependencies": {
     "@adviser/cement": "^0.5.37",
-    "maplibre-gl": "6.16.0",
+    "maplibre-gl": "6.22.0",
     "vite": "^7.3.8",
     "vitest": "5.1.2",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3",
     "@types/node": "^22.0.0"
   },
-  "generatedFrom": "f97628e76e5dd6ae5fabc1936f5a43f4970b4d0a"
+  "generatedFrom": "3f8abbc92d79fa9cff9457344af288c7be867f36"
 }
