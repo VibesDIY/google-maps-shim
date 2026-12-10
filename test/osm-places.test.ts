@@ -38,8 +38,9 @@ function recordingFetch(answer: (url: string, init?: RequestInit) => Response): 
   };
 }
 
-const json = (body: unknown, status = 200) =>
-  new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json" } });
+function json(body: unknown, status = 200) {
+  return new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json" } });
+}
 
 const GEOAPIFY_BODY = {
   type: "FeatureCollection",
